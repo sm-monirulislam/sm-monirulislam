@@ -48,7 +48,6 @@
 
 - 🌐 Website: https://sm-monirul.top
 - 📧 Email: smmonirulxy@gmail.com
-- 💬 Telegram: https://t.me/monirul_Islam_SM
 - Telegram Channel:https://t.me/sm_iptv_bd
 
 ---
